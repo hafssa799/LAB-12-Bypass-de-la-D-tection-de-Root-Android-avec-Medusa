@@ -1,6 +1,7 @@
 # LAB-12-Bypass-de-la-D-tection-de-Root-Android-avec-Medusa
 
 <img width="948" height="437" alt="image" src="https://github.com/user-attachments/assets/938181ae-73d0-4768-9535-8621b652ac4e" />
+
 ## Étape 1 — Préparer l’environnement Android et Frida
 
 ### 1. Installer Frida côté PC:
