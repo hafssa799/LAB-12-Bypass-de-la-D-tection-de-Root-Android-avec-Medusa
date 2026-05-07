@@ -44,6 +44,29 @@
 ## Étape 4 — Validation du bypass
 
 - Sans Medusa
+  
 L’application est lancée normalement via ADB.
+
 <img width="440" height="358" alt="image" src="https://github.com/user-attachments/assets/83c69b84-5903-4f3e-b3ce-a87ea8fbd69f" />
+
+Elle s’ouvre sans problème dans l’émulateur et aucun message de type “Root detected” n’est affiché.
+
+- Avec Medusa
+  
+L’application est analysée avec Medusa, un outil basé sur des scripts et des 
+
+hooks. L’application est bien détectée via des commandes internes comme : load, 
+
+run, hook, search, memops.
+
 ## Etape 5 - Problèmes courants avec Medusa et solutions
+
+<img width="935" height="185" alt="image" src="https://github.com/user-attachments/assets/315680dd-b50a-4a86-9e92-c177015964e8" />
+
+- Connexion à l’appareil échoue
+  
+Vérifier que adb devices affiche bien l’émulateur
+
+S’assurer que frida-server est bien en cours d’exécution
+
+Aligner les versions de Frida (PC et serveur)
